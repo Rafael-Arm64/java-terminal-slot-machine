@@ -19,11 +19,11 @@ public class app {
 
              System.out.println(slot1 + " | " +  slot2 + " | " + slot3);
              
-            if (slot1 == slot2 || slot1 == slot3 || slot1 == slot3 || slot2 == slot3) {
-                System.out.println("TWO OF A KIND!!");
-
-            } else if (slot1 == slot2 && slot1 == slot3) {
+            if (slot1 == slot2 && slot1 == slot3) {
                 System.out.println("JACKPOT!!!!!!!!!!!!");
+
+            } else if (slot1 == slot2 || slot1 == slot3 || slot2 == slot3) {
+                System.out.println("TWO OF A KIND!!");
                 } else {
                     System.out.println("BETTER LUCK NEXT TIME ENTER 1 TO CONTINUE OR 0 TO EXIT");
                 }
